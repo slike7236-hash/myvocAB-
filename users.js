@@ -36,9 +36,9 @@ const premiumUsers = {
     //Maftuna
     "7542713313": ["eway1"],
     //Shahram 23-noyabr ishlamasligi kerak
-    "7499499363": ["eway1"],
+    "74994993630": ["eway1"],
     //Feruza 25-noyabr ishlamasligi kerak
-    "8194115305": ["eway1"],
+    "81941153050": ["eway1"],
 //Madina 28-noyabr ishlamasligi kerak
     "6453341550": ["eway1"],
     //Mohinur 4-dekabr ishlamasligi kerak
@@ -51,6 +51,8 @@ const premiumUsers = {
     "6501157564": ["eway1"],
     //Mehribon 16 dekabr oxirgi kun 10 ishgʻamaydi
     "8441605288": ["eway1"],
+    //Dildora 1-Yanvar 
+    "5585081512": ["eway1"],
     "7363384471": ["ess1", "ess2", "ess3", "ess4", "ess5", "ess6"]
     // Yangi sotib olgan xaridorlarni faqat shu yerga qo'shasiz!
 };
