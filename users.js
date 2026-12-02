@@ -12,7 +12,7 @@ const premiumUsers = {
     //Muhammadamin ibragimov
     "64162529570": ["eway1"],
      //Rahimjon
-    "8006259350": ["eway1"],
+    "800625935": ["eway1"],
      //Dinora
     "69554833650": ["eway1"],
      //Shaxnoza
