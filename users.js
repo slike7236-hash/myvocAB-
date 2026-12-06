@@ -9,7 +9,7 @@ const premiumUsers = {
     "761219435": ["ess2", "eway1"],
     //Sharofat Yanvar 
     "7024497096": ["eway1"],
-     //Abubakir
+     //Abubakirý
     "8611827345": ["eway1"],
     //Muhammadamin ibragimov
     "64162529570": ["eway1"],
@@ -33,8 +33,8 @@ const premiumUsers = {
     "8205119508": ["eway1"],
      //Iymona
     "88115439030": ["eway1"],
-     //Aziza
-    "63431191200": ["eway1"],
+     //Aziza 11 yanvar
+    "6343119120": ["eway1"],
     //Maftuna
     "7542713313": ["eway1"],
     //Shahram 23-noyabr ishlamasligi kerak
@@ -44,7 +44,7 @@ const premiumUsers = {
 //Madina 28-noyabr ishlamasligi kerak
     "6453341550": ["eway1"],
     //Mohinur 4-dekabr ishlamasligi kerak
-    "5429444937": ["eway1"],
+    "54294449370": ["eway1"],
     //Akbar Dekabr 8 oxirgi kun 9 ishgʻamaydi
     "632818631": ["eway1"],
     //Gulbahor Dekabr 9 oxirgi kun 10 ishgʻamaydi
