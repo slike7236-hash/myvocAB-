@@ -39,8 +39,8 @@ const premiumUsers = {
     "7542713313": ["eway1"],
     //Shahram 23-noyabr ishlamasligi kerak
     "74994993630": ["eway1"],
-    //Feruza 25-noyabr ishlamasligi kerak
-    "81941153050": ["eway1"],
+    //Feruza 11-yanvarishlamasligi kerak
+    "8194115305": ["eway1"],
 //Madina 28-noyabr ishlamasligi kerak
     "6453341550": ["eway1"],
     //Mohinur 4-dekabr ishlamasligi kerak
