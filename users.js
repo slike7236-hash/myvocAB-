@@ -46,9 +46,9 @@ const premiumUsers = {
     //Mohinur 4-dekabr ishlamasligi kerak
     "54294449370": ["eway1"],
     //Akbar Dekabr 8 oxirgi kun 9 ishgʻamaydi
-    "632818631": ["eway1"],
+    "6328186310": ["eway1"],
     //Gulbahor Dekabr 9 oxirgi kun 10 ishgʻamaydi
-    "841835044": ["eway1"],
+    "8418350440": ["eway1"],
      //Sevinch dekabr 15 oxirgi kun 10 ishgʻamaydi
     "6501157564": ["eway1"],
     //Mehribon 16 dekabr oxirgi kun 10 ishgʻamaydi
