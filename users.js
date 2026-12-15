@@ -55,6 +55,8 @@ const premiumUsers = {
     "8441605288": ["eway1"],
     //Sabriddin 20 yanvar 
     "8699838723": ["eway1"],
+    //Osiyo 20 yanvar 
+    "7248900420": ["eway1"],
     //Dildora 1-Yanvar 
     "5585081512": ["eway1"],
     "7363384471": ["eway2","ess1", "ess2", "ess3", "ess4", "ess5", "ess6"]
