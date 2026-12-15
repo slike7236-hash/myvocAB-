@@ -53,6 +53,8 @@ const premiumUsers = {
     "6501157564": ["eway1"],
     //Mehribon 16 dekabr oxirgi kun 10 ishgʻamaydi
     "8441605288": ["eway1"],
+    //Sabriddin 20 yanvar 
+    "8699838723": ["eway1"],
     //Dildora 1-Yanvar 
     "5585081512": ["eway1"],
     "7363384471": ["eway2","ess1", "ess2", "ess3", "ess4", "ess5", "ess6"]
