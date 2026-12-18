@@ -45,8 +45,6 @@ const premiumUsers = {
     "6453341550": ["eway1"],
     //Mohinur 4-dekabr ishlamasligi kerak
     "54294449370": ["eway1"],
-    //Akbar Dekabr 8 oxirgi kun 9 ishgʻamaydi
-    "6328186310": ["eway1"],
     //Gulbahor Dekabr 9 oxirgi kun 10 ishgʻamaydi
     "8418350440": ["eway1"],
      //Sevinch dekabr 15 oxirgi kun 10 ishgʻamaydi
@@ -59,6 +57,8 @@ const premiumUsers = {
     "7248900420": ["eway1"],
     //Dildora 1-Yanvar 
     "5585081512": ["eway1"],
+    //Akbar 22- yanvar 
+    "632818631": ["eway2"],
     "7363384471": ["eway2","ess1", "ess2", "ess3", "ess4", "ess5", "ess6"]
     // Yangi sotib olgan xaridorlarni faqat shu yerga qo'shasiz!
 };
