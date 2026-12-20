@@ -61,6 +61,8 @@ const premiumUsers = {
     "632818631": ["eway2"],
     //Sarvar 26- yanvar 
     "1143104657": ["eway1"],
+    //Aziza 26- yanvar 
+    "841835044": ["eway2"],
     "7363384471": ["eway2","ess1", "ess2", "ess3", "ess4", "ess5", "ess6"]
     // Yangi sotib olgan xaridorlarni faqat shu yerga qo'shasiz!
 };
