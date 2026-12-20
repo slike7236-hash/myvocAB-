@@ -48,9 +48,9 @@ const premiumUsers = {
     //Gulbahor Dekabr 9 oxirgi kun 10 ishgʻamaydi
     "8418350440": ["eway1"],
      //Sevinch dekabr 15 oxirgi kun 10 ishgʻamaydi
-    "6501157564": ["eway1"],
+    "65011575640": ["eway1"],
     //Mehribon 16 dekabr oxirgi kun 10 ishgʻamaydi
-    "8441605288": ["eway1"],
+    "84416052880": ["eway1"],
     //Sabriddin 20 yanvar 
     "8699838723": ["eway1"],
     //Osiyo 20 yanvar 
@@ -59,6 +59,8 @@ const premiumUsers = {
     "5585081512": ["eway1"],
     //Akbar 22- yanvar 
     "632818631": ["eway2"],
+    //Sarvar 26- yanvar 
+    "1143104657": ["eway1"],
     "7363384471": ["eway2","ess1", "ess2", "ess3", "ess4", "ess5", "ess6"]
     // Yangi sotib olgan xaridorlarni faqat shu yerga qo'shasiz!
 };
