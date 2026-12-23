@@ -69,6 +69,8 @@ const premiumUsers = {
     "8729171628": ["eway2"],
     //Sevinch 28- yanvar 
     "6501157564": ["eway2"],
+    //Shahrizoda 29- yanvar 
+    "761219435": ["eway2"],
     "7363384471": ["eway2","ess1", "ess2", "ess3", "ess4", "ess5", "ess6"]
     // Yangi sotib olgan xaridorlarni faqat shu yerga qo'shasiz!
 };
